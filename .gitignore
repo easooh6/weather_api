@@ -2,3 +2,9 @@
 /venv
 venv/
 .env
+.env.local
+app/backend/logs
+app/frontend/node_modules
+app/frontend/.next
+app/frontend/npm-debug.log
+*.log
